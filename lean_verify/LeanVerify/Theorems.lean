@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hammerhead_wide_vision_reentrancy_blocked
+#print axioms hammerhead_wide_vision_underpaid_rejected
+#print axioms hammerhead_wide_vision_zero_owner_rejected
+#print axioms hammerhead_wide_vision_mint_preserves_cap
+#print axioms hammerhead_wide_vision_mint_conserves_supply_diff
+end LeanVerify
